@@ -2,6 +2,24 @@
 
 Called Atrium until version 2.7.
 
+## 2.9 · 29 December 2026
+
+Better suggestions from Type, quicker screenshots, and GPU, temperature and fan readings.
+
+- **Fixed: a word in the wrong window.** If you opened an app while Tabsworth was running and then opened a second window, Tab could type a word meant for the first window into the second. Type now checks where you're typing before it puts anything in.
+- **Suggestions you can trust more.** Type shows a word only when it's fairly sure of it, starts sooner, and offers more at the start of a message and in the middle of a sentence. Choose Fewer, Balanced or More with the new How often setting in Settings › Type.
+- **A new recommended model.** On Macs with 16 GB of memory or more, new users now start with Gemma 4 E2B, called Sharper. It finishes more of your typing, for a 3.4 GB download. If you already use Type, you keep your model, and Settings tells you if there's a better one for your Mac.
+- **Replies that fit the message.** Turn on Use the message I'm replying to and Type reads the words near your text box, on your Mac only.
+- **British or American spelling.** Type follows the spelling your Mac uses. It also fixes more typos and changes fewer words that were already right.
+- **Learns how you write.** With Remember what I write on, Type learns from the paragraphs you finish and stops offering a word you keep typing past. Both switches are off until you turn them on.
+- **Quicker screenshots.** The editor is ready almost as soon as you let go, and Tabsworth no longer uses more and more memory as you take pictures. Copying text no longer holds up your next capture.
+- **Pick an area exactly.** While you drag, press the arrow keys to nudge the edge (with Shift for bigger steps), hold Space to move the whole selection or hold Z to zoom in. You can also drag right to the edges of the screen.
+- **Nothing lost in the editor.** Esc now places the label you're typing instead of throwing it away. If Recent Screenshots is on, you can close the editor without a warning and your marks are kept there. New shapes stay selected, so you can move or change them straight away.
+- **GPU, temperature and fans.** See them in the menu bar, the panel, alerts and the desktop widget. Fan speeds are in the temperature details. Tabsworth only reads the sensors, needs no password and never controls a fan.
+- **Disk speed.** The Full panel shows how fast your disk is reading and writing, and the menu bar can too.
+- **Easier to set up.** The guide marks the two Type switches that help most, and tells you if macOS's own suggestions are on as well.
+- **Small things:** one quick extra Tab after a suggestion's last word no longer puts a tab in your text, and the panel says why Type has gone quiet. Whole numbers and times are offered in one go. After you cancel a capture, the keyboard goes back to the app you were using. Recordings of a still screen are saved whole.
+
 ## 2.8.3 · 25 December 2026
 
 The setup guide now shows what Tabsworth costs and where to buy it.
