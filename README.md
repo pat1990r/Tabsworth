@@ -22,7 +22,7 @@ Tabsworth is a small, native menu bar app for macOS. It used to be called Atrium
 
 - **Type**: grey suggestions as you type, in any app, from a language model that runs on your Mac, plus email templates, your own words, snippets, Writing Tools and dictation.
 - **Screenshots**: area, window, screen and scrolling captures, an editor you can reopen later, markup on your iPad, text search and screen recording.
-- **Stats**: CPU, memory, disk, network and batteries (your AirPods too) in the menu bar, on your desktop and in Control Centre, with alerts and a switch to keep your Mac awake.
+- **Stats**: CPU, GPU, memory, disk, network, temperature, fans and batteries (your AirPods too) in the menu bar, on your desktop and in Control Centre, with alerts and a switch to keep your Mac awake.
 
 It looks and behaves like part of macOS: a drop-down panel like Apple's own menus, Settings laid out like System Settings, no Dock icon, and nothing in the way until you need it.
 
@@ -35,6 +35,8 @@ It looks and behaves like part of macOS: a drop-down panel like Apple's own menu
 </p>
 
 - **Inline suggestions.** Grey words appear right after the last word you typed, in Mail, Notes, Slack, Word, your browser and nearly everywhere else. Press **Tab** to take the next word, or **⌥Tab** to take the whole suggestion. If Tabsworth can't tell exactly where your text ends, it shows nothing rather than something in the wrong place.
+- **As many suggestions as you like.** Set **How often** to Fewer, Balanced or More in Settings › Type. Turn on **Use the message I'm replying to** and replies fit what was asked. It follows your Mac's spelling, British or American, and offers to fix a typo as you go.
+- **A model that suits your Mac.** The guide recommends Sharper (Gemma 4 E2B) from 16 GB of memory, or the smaller Balanced (MiniCPM5 2B) below that. You can switch at any time in Settings.
 - **Proofread.** Select text and press **⌃⌥⌘G**. Corrections appear in place, the old words struck through and the new ones underlined.
 - **Dictation.** Turn it on in Settings › Dictation. Click in any text box, press **⌃⌥⌘T** (or hold **Right Option**) and speak. Your words go in when you finish, and **Esc** cancels. Speech is turned into text on your Mac by Apple's speech engine, or by Whisper if you download one of its models in Settings › Dictation › Speech Engine. Um, er and repeated words are tidied away, with **Use What I Said** to put back exactly what you said.
 - **Writing Tools.** Select text and press **⌃⌥⌘E** to rewrite it as Professional, Friendly, Formal or Concise, or to restructure, pull out key points, summarise or compose from a request. **Replace** puts the result in place of your selection.
@@ -61,7 +63,7 @@ It looks and behaves like part of macOS: a drop-down panel like Apple's own menu
 </p>
 
 - **Every kind of capture.** Area, window, full screen, repeat last area, delayed, and **scrolling capture** that scrolls a page one step at a time and stitches it into one tall image. It stops at the bottom by itself, and Esc keeps what it has so far.
-- **Exact area screenshots.** A magnifier and the selection's size follow the pointer while you drag. Press **Shift** to hide or show the magnifier. The window picker names both the app and the window.
+- **Exact area screenshots.** A magnifier and the selection's size follow the pointer while you drag. Press **Shift** to hide or show the magnifier and the arrow keys to nudge, or hold **Space** to move the selection and **Z** to zoom in. The window picker names both the app and the window.
 - **A calm editor.** Tools sit in the title bar like Preview's Markup: arrows, boxes, ovals, lines, text, speech bubbles, highlighter, pen, numbered counters, crop and hide. The tool in hand is highlighted in blue and its options sit in a small floating bar at the bottom. Everything is undoable.
 - **Annotate on iPad.** Click the iPad button next to Share, or press **⇧⌘A**. Apple's Markup opens: click **Annotate on iOS Device**, pick your iPad or iPhone, draw with Apple Pencil and tap Done. The picture comes straight back to the editor, and ⌘Z undoes it. Both devices need the same Apple Account, with Wi-Fi, Bluetooth and Handoff on.
 - **Edit a screenshot again.** **Recent Screenshots** (**⌃⌥⌘H**) keeps the last 20 screenshots you opened in the editor. Open one and every arrow, box and label is still there to move or change.
@@ -85,11 +87,12 @@ It looks and behaves like part of macOS: a drop-down panel like Apple's own menu
   <img src="docs/images/menubar-item.png" height="54" alt="Tabsworth's readings in the menu bar">
 </p>
 
-- **Pick what shows, and how.** CPU, memory, disk, battery and network speed, in the order you like, in 18 styles: symbol and value, gauges, rings, level bars, a graph, value over label, pairs, capsules, Calm (one small gauge until something is busy), Bow tie (no readings at all, or switch the bow tie on beside them), a Live Activity pill and more. Any reading can turn orange when it gets busy, and Settings shows each style as a picture on your own wallpaper colour.
+- **Pick what shows, and how.** CPU, GPU, memory, disk space or speed, battery, network speed and temperature, in the order you like, in 18 styles: symbol and value, gauges, rings, level bars, a graph, value over label, pairs, capsules, Calm (one small gauge until something is busy), Bow tie (no readings at all, or switch the bow tie on beside them), a Live Activity pill and more. Any reading can turn orange when it gets busy, and Settings shows each style as a picture on your own wallpaper colour.
 - **One item, or one for each reading.** Show each reading as its own menu bar item and ⌘-drag them wherever you like, with Standard, Compact or Tight spacing and a colour for each reading.
 - **A panel like Apple's menus.** Click the menu bar item for a drop-down panel in one of five styles: Full, Compact, Control Centre, Widgets, or Menu List (like the Wi-Fi and Bluetooth menus). Its Capture module puts Area, Window, Screen and Record one click away. It never scrolls: on a smaller screen it closes up or uses columns.
 - **A bow tie of its own.** A small bow tie at the top of the panel has a soft glow that warms as your Mac gets busy, and changes for a few days a year. Turn it off in Settings › General › Personality.
 - **The detail behind each number.** Open a reading to see a graph over 1 minute, 10 minutes or 1 hour, the apps using the most of it, per-core load, memory pressure and swap, battery health, cycles and level over the last 24 hours, and plugged-in drives with an Eject button.
+- **Temperature and fans.** See the hotter of your CPU and GPU, and how fast each fan is turning. Tabsworth reads your Mac's own sensors, needs no password for it and never controls a fan.
 - **Bluetooth batteries.** See your AirPods (each earbud and the case), Magic Keyboard, Mouse and Trackpad in the panel, the widget or the menu bar.
 - **A desktop widget and Control Centre.** Add Tabsworth's readings to your desktop or Notification Centre in three sizes; the large one also has your device batteries and buttons for a screenshot, a recording and Keep Awake. Put Keep Awake, Screenshot Area, Screenshot Window, Record Screen, Dictate and Writing Tools in Control Centre or the menu bar from Control Centre › Edit Controls.
 - **Alerts.** Get a notification when something needs you, such as the processor staying above 90% for 5 minutes, the battery falling below 20% or your AirPods running low. Choose your rules in Settings › Alerts.
@@ -146,9 +149,9 @@ Tabsworth does its work on your Mac. What you type and capture stays there, unle
 
 | | What happens |
 |---|---|
-| **Suggestions and Writing Tools** | Run on a language model on your Mac (MiniCPM5 or Qwen 3.5, through [llama.cpp](https://github.com/ggml-org/llama.cpp)), or on Apple Intelligence for Writing Tools. Tabsworth downloads the model once, during setup. After that, Type works with no internet connection. |
+| **Suggestions and Writing Tools** | Run on a language model on your Mac (Gemma 4, MiniCPM5 or Qwen 3.5, through [llama.cpp](https://github.com/ggml-org/llama.cpp)), or on Apple Intelligence for Writing Tools. Tabsworth downloads the model once, during setup. After that, Type works with no internet connection. |
 | **Reading what you type** | Tabsworth uses macOS Accessibility to see the text around the cursor, so it can suggest the next words. Tabsworth stays out of password fields. |
-| **Typing history** | Off until you turn on **Remember what I write**. It's then kept on your Mac, encrypted, to make suggestions more personal. You can see it, delete it or turn it off in Settings › Type › Advanced… › History. |
+| **Typing history** | Off until you turn on **Remember what I write**. It's then kept on your Mac, encrypted, to make suggestions more personal. You can see it, delete it or turn it off in Settings › Type › Your Saved Writing. |
 | **Dictation (optional)** | Off until you turn it on. Apple's speech engine turns your voice into text on your Mac. macOS downloads its speech model once per language, the first time you dictate. If you choose Whisper instead, its model downloads from Hugging Face only when you click Download. Audio is never saved or sent anywhere, and dictation stays out of password fields. |
 | **Screenshots and search** | Saved where you choose. Text search and Hide Personal Info use Apple's on-device Vision framework. Recent Screenshots keeps its copies on your Mac, and you can turn it off or clear it in Settings › Screenshots › Editor. Annotate on iPad goes straight to your own iPad through Apple's Continuity. |
 | **iCloud sync (optional)** | Settings and shortcut keys sync between your Macs through your own iCloud account. It's off until you choose it in the setup guide or in Settings › General. If you updated from 2.8.1 or earlier with sync on, it stays on. Which dictation engine you use stays on each Mac, since its model is downloaded there. Typing-history sync is a separate switch, off by default, and is end-to-end encrypted. |
@@ -165,7 +168,7 @@ Try Tabsworth free for 30 days. After that, a licence is a one-time purchase of 
 
 1. [Download Tabsworth](https://github.com/pat1990r/Tabsworth/releases/latest/download/Tabsworth.dmg).
 2. Open it and drag **Tabsworth** into **Applications**.
-3. Open Tabsworth from Applications. A short guide walks you through the two permissions, downloads the language model (about 1.6 GB) and shows you a first suggestion.
+3. Open Tabsworth from Applications. A short guide walks you through the two permissions, downloads the language model (1.6 or 3.4 GB, depending on your Mac's memory) and shows you a first suggestion.
 
 Tabsworth is signed with an Apple Developer ID and notarised by Apple, so it opens without warnings.
 
@@ -177,7 +180,7 @@ Tabsworth updates itself. It checks this page once a day and offers new versions
 
 - **macOS 26 Tahoe** or later
 - A Mac with **Apple silicon**. Tabsworth doesn't open on Intel Macs
-- About **2 GB** of free space for the suggestions model (3 GB for the Sharper one), plus about **3 GB** more if you add a Writing Tools model instead of using Apple Intelligence
+- About **2 GB** of free space for the Balanced suggestions model, or **4 GB** for Sharper, plus about **3 GB** more if you add a Writing Tools model instead of using Apple Intelligence
 
 ## What's new
 
