@@ -102,6 +102,10 @@ It looks and behaves like part of macOS: a drop-down panel like Apple's own menu
 - **Keep Awake.** One switch in the panel stops your Mac and display from sleeping for 15 minutes, an hour, two hours, until morning or until you turn it off, with a cup in the menu bar showing the time left. Settings › Keep Awake can also keep it on while Tabsworth records or while chosen apps are open, and it stops by itself when the battery runs low.
 - **Your buttons, your order.** Choose which capture buttons come first in Settings › Drop-down Panel › Buttons. Everything else is in the panel's More menu, with its keyboard shortcut.
 
+<p align="center">
+  <img src="docs/images/panel-compact.png" width="576" alt="The Compact panel as a Grid and as a List, with the same readings">
+</p>
+
 <table>
   <tr>
     <td><img src="docs/images/settings-menubar.png" alt="Settings, Menu Bar pane, with a live preview of the menu bar item"></td>
