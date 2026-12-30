@@ -2,6 +2,22 @@
 
 Called Atrium until version 2.7.
 
+## 2.9.1 · 30 December 2026
+
+A shorter Compact panel in two layouts, new menu bar styles, and Settings that are easier to find your way around.
+
+- **A new Compact panel.** It's about a quarter shorter, so more fits on a small screen. Choose Grid, which puts readings side by side, or List, which gives each one its own row, in Settings › Drop-down Panel. Type, Dictate and Keep Awake now share one row, and a recording and dictation each have their own Stop button.
+- **Three new menu bar styles.** Compact Numbers has full-size numbers over short labels. Compact Pairs fits two readings in each column. Individual lets you choose a style for each reading.
+- **Readings that appear when they matter.** Turn on Adaptive Stats and choose which readings always show, which appear only when they're busy or need attention, and which stay in the panel. Fixed width stops your other menu bar icons moving about. It's off until you turn it on.
+- **Find a style faster.** All Styles shows all 21 at their real size. Star your favourites, then right-click Tabsworth in the menu bar to switch between them. Choose Configuration has ready-made setups to start from.
+- **A clearer Type page.** Try a suggestion at the top of Settings › Type, with length, frequency and position just below. What used to be under Advanced is now listed on the page itself.
+- **Better Settings search.** The closest match comes first, and choosing it takes you to the setting itself.
+- **One page for shortcuts.** Change any of Tabsworth's shortcuts in Settings › Shortcuts. It tells you if one is already in use, and one click puts back the original.
+- **Dictation that stays put.** If you move the cursor or an app won't take the words, Tabsworth keeps them for you to copy instead of typing them in the wrong place. Esc now cancels until the words go in, and Test Microphone checks that your Mac can hear you.
+- **Safer Writing Tools and Proofread.** Before replacing anything, Tabsworth checks that your selection hasn't changed. Writing Tools also points out numbers and addresses that are different from your original. Proofread keeps your curly quotes and no longer adds an extra full stop.
+- **Small things:** General settings are shorter, with every permission under Permissions, and Drop-down Panel has its own App Warnings row. You can reach every control in the Compact panel with Tab.
+- **Fixed:** Esc closes the copied-text panel without a click first. While the panel is open, Tab and Esc work there instead of in a suggestion behind it. The editor no longer keeps the memory of a closed picture after you've recorded your screen.
+
 ## 2.9 · 29 December 2026
 
 Better suggestions from Type, quicker screenshots, and GPU, temperature and fan readings.

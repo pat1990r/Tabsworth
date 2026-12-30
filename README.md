@@ -35,7 +35,7 @@ It looks and behaves like part of macOS: a drop-down panel like Apple's own menu
 </p>
 
 - **Inline suggestions.** Grey words appear right after the last word you typed, in Mail, Notes, Slack, Word, your browser and nearly everywhere else. Press **Tab** to take the next word, or **⌥Tab** to take the whole suggestion. If Tabsworth can't tell exactly where your text ends, it shows nothing rather than something in the wrong place.
-- **As many suggestions as you like.** Set **How often** to Fewer, Balanced or More in Settings › Type. Turn on **Use the message I'm replying to** and replies fit what was asked. It follows your Mac's spelling, British or American, and offers to fix a typo as you go.
+- **As many suggestions as you like.** Set **Frequency** to Fewer, Balanced or More in Settings › Type. Turn on **Use the message I'm replying to** and replies fit what was asked. It follows your Mac's spelling, British or American, and offers to fix a typo as you go.
 - **A model that suits your Mac.** The guide recommends Sharper (Gemma 4 E2B) from 16 GB of memory, or the smaller Balanced (MiniCPM5 2B) below that. You can switch at any time in Settings.
 - **Proofread.** Select text and press **⌃⌥⌘G**. Corrections appear in place, the old words struck through and the new ones underlined.
 - **Dictation.** Turn it on in Settings › Dictation. Click in any text box, press **⌃⌥⌘T** (or hold **Right Option**) and speak. Your words go in when you finish, and **Esc** cancels. Speech is turned into text on your Mac by Apple's speech engine, or by Whisper if you download one of its models in Settings › Dictation › Speech Engine. Um, er and repeated words are tidied away, with **Use What I Said** to put back exactly what you said.
@@ -87,10 +87,11 @@ It looks and behaves like part of macOS: a drop-down panel like Apple's own menu
   <img src="docs/images/menubar-item.png" height="54" alt="Tabsworth's readings in the menu bar">
 </p>
 
-- **Pick what shows, and how.** CPU, GPU, memory, disk space or speed, battery, network speed and temperature, in the order you like, in 18 styles: symbol and value, gauges, rings, level bars, a graph, value over label, pairs, capsules, Calm (one small gauge until something is busy), Bow tie (no readings at all, or switch the bow tie on beside them), a Live Activity pill and more. Any reading can turn orange when it gets busy, and Settings shows each style as a picture on your own wallpaper colour.
+- **Pick what shows, and how.** CPU, GPU, memory, disk space or speed, battery, network speed and temperature, in the order you like, in 21 styles: symbol and value, Compact Pairs, Compact Numbers, gauges, rings, level bars, a graph, value over label, capsules, Calm (one small gauge until something is busy), Bow tie (no readings at all, or switch the bow tie on beside them), a Live Activity pill and more. Any reading can turn orange when it gets busy. Star the styles you like and right-click the menu bar item to switch between them.
+- **Quiet until it matters.** With Adaptive Stats, choose which readings always show, which appear only when they're busy or need attention, and which stay in the panel.
 - **One item, or one for each reading.** Show each reading as its own menu bar item and ⌘-drag them wherever you like, with Standard, Compact or Tight spacing and a colour for each reading.
-- **A panel like Apple's menus.** Click the menu bar item for a drop-down panel in one of five styles: Full, Compact, Control Centre, Widgets, or Menu List (like the Wi-Fi and Bluetooth menus). Its Capture module puts Area, Window, Screen and Record one click away. It never scrolls: on a smaller screen it closes up or uses columns.
-- **A bow tie of its own.** A small bow tie at the top of the panel has a soft glow that warms as your Mac gets busy, and changes for a few days a year. Turn it off in Settings › General › Personality.
+- **A panel like Apple's menus.** Click the menu bar item for a drop-down panel in one of five styles: Full, Compact, Control Centre, Widgets, or Menu List (like the Wi-Fi and Bluetooth menus). Compact comes as a Grid or a List. Its Capture module puts Area, Window, Screen and Record one click away. It never scrolls: on a smaller screen it closes up or uses columns.
+- **A bow tie of its own.** A small bow tie at the top of the panel has a soft glow that warms as your Mac gets busy, and changes for a few days a year. Turn it off in Settings › General.
 - **The detail behind each number.** Open a reading to see a graph over 1 minute, 10 minutes or 1 hour, the apps using the most of it, per-core load, memory pressure and swap, battery health, cycles and level over the last 24 hours, and plugged-in drives with an Eject button.
 - **Temperature and fans.** See the hotter of your CPU and GPU, and how fast each fan is turning. Tabsworth reads your Mac's own sensors, needs no password for it and never controls a fan.
 - **Bluetooth batteries.** See your AirPods (each earbud and the case), Magic Keyboard, Mouse and Trackpad in the panel, the widget or the menu bar.
@@ -100,6 +101,10 @@ It looks and behaves like part of macOS: a drop-down panel like Apple's own menu
 - **App-hog warning.** When an app uses lots of CPU for minutes on end, or too much memory while memory is tight, Tabsworth shows an orange dot and offers to quit it.
 - **Keep Awake.** One switch in the panel stops your Mac and display from sleeping for 15 minutes, an hour, two hours, until morning or until you turn it off, with a cup in the menu bar showing the time left. Settings › Keep Awake can also keep it on while Tabsworth records or while chosen apps are open, and it stops by itself when the battery runs low.
 - **Your buttons, your order.** Choose which capture buttons come first in Settings › Drop-down Panel › Buttons. Everything else is in the panel's More menu, with its keyboard shortcut.
+
+<p align="center">
+  <img src="docs/images/panel-compact.png" width="576" alt="The Compact panel as a Grid and as a List, with the same readings">
+</p>
 
 <table>
   <tr>
@@ -118,9 +123,9 @@ It looks and behaves like part of macOS: a drop-down panel like Apple's own menu
 
 After you install Tabsworth, a short guide asks whether to sync with iCloud and which features you want: Mac stats, Type, screenshots and recording, or dictation. It sets up only those, each with its own permission, and what you leave out stays off. Then look for Tabsworth's icon at the top right of your screen: click it for the panel, or right-click it for Settings and Quit.
 
-Settings is laid out like System Settings. Type in the search field at the top of the sidebar to find any setting, and each page opens with a picture of what it changes. Your licence and version are in the Tabsworth card at the top. To add the widget, click and hold the desktop, choose **Edit Widgets** and look for Tabsworth; Settings › General › Widgets & Control Centre shows how.
+Settings is laid out like System Settings. Type in the search field at the top of the sidebar to go straight to any setting. Your licence and version are in the Tabsworth card at the top. To add the widget, click and hold the desktop, choose **Edit Widgets** and look for Tabsworth; Settings › General › Widgets & Control Centre shows how.
 
-These keys work everywhere. You can change any of them in Settings.
+These keys work everywhere. You can change any of them in Settings › Shortcuts.
 
 | Keys | What it does |
 |---|---|
