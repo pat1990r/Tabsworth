@@ -2,6 +2,18 @@
 
 Called Atrium until version 2.7.
 
+## 2.9.2 · 31 December 2026
+
+More suggestions when you ask for them, and a setup guide that walks you through every step.
+
+- **More really means more.** Set Frequency to More in Settings › Type and suggestions now appear almost every time you pause, and they're longer. More of them will be wrong, and unsure numbers still stay hidden. More also stops leaving out words you've typed past before. Fewer and Balanced haven't changed.
+- **A friendlier start.** The setup guide now shows what Tabsworth can do first. Choose Quick Setup to start with Mac stats and Type, or Customise My Setup to pick for yourself.
+- **Help with permissions.** While System Settings is open, a small Tabsworth window explains one step at a time, including the new steps on macOS 27.3. Click the info button beside any permission to see what it's for, what it allows and how to turn it off.
+- **Practise first.** Try Tab, Writing Tools, dictation and a screenshot from the guide before you use them for real.
+- **Clearer downloads.** The guide shows how much of a language model is left, lets you carry on while it downloads, and picks up where it stopped.
+- **Honest progress.** The guide's last page and sidebar show what's ready and what still needs you, and you can skip anything and come back later.
+- **Permissions in Settings.** Settings › General now groups permissions by what your features need, what's optional and what's already allowed.
+
 ## 2.9.1 · 30 December 2026
 
 A shorter Compact panel in two layouts, new menu bar styles, and Settings that are easier to find your way around.
