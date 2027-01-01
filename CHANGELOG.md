@@ -2,6 +2,22 @@
 
 Called Atrium until version 2.7.
 
+## 2.9.3 · 1 January 2027
+
+Fixes from a full check of the app, including two that could lose your work and two that could show private text.
+
+- **Blurred text stays hidden.** A magnifier over a blurred or covered area showed what was underneath, in the saved picture too. It now enlarges the blur instead. If you've shared a picture with a magnifier over something you'd hidden, check it.
+- **Your selected text is safe.** Pressing Return while Writing Tools or Proofread shows its answer now puts that answer in. Before, Return could go to the app behind and delete what you'd selected.
+- **Open pictures are kept.** With Recent Screenshots on, the picture you're editing is saved as you work, so it's still there if Tabsworth is forced to quit.
+- **Deleted means deleted.** Deleting a saved passage in Settings › Type no longer leaves the start of it in Tabsworth's settings file.
+- **Much less memory for GIFs.** Saving a 20-second full-size GIF now uses about 1 GB of memory at most. Before, it could need more than 10 GB. The size shown before you save is now measured rather than guessed.
+- **Type in the ChatGPT app.** Type now wakes up by itself in ChatGPT and other apps built the same way.
+- **Better captures.** Pictures of a window have their whole shadow and the same room on every side. Capturing the front window no longer picks a tiny hidden one, and scrolling captures come out whole when Settings is open behind them.
+- **Easier setup.** You can type your password while the small help window is open, and it shows every step at once. New setups start with the Compact Pairs menu bar style.
+- **Dictation keeps listening.** Choosing a microphone by name no longer stops dictation after a few seconds.
+- **A space after every word.** With Include the space after a word on, the last word of a suggestion gets its space too.
+- **Small things:** ⌘Q and the other usual keys work in Tabsworth's windows, and you can quit while a Settings sheet is open. Esc closes an open list in the editor before the editor itself. Recording a shortcut that's already taken tells you so instead of running it. Click a style's picture in All Styles to choose it. Spotlight dims blurred areas and magnifiers outside it.
+
 ## 2.9.2 · 31 December 2026
 
 More suggestions when you ask for them, and a setup guide that walks you through every step.
